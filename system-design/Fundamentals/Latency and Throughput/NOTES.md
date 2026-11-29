@@ -2,14 +2,15 @@
 Latency measures how long a single request takes to complete, while throughput measures how much work or data a systems processes over a given period.
 
 **Latency**
-Times elapsed since sending a request to recieving a response. Lower is better interactive feel
+Times elapsed since sending a request to recieving a response. Lower is better interactive feel.
 *hardware reads latency*
-Send 1 KB bytes over 1 Gbps network     10,000   ns       10 us
-Read 4 KB randomly from SSD*           150,000   ns      150 us 
-Read 1 MB sequentially from memory     250,000   ns      250 us
-Read 1 MB sequentially from SSD*     1,000,000   ns    1,000 us    1 ms 
-HDD seek                            10,000,000   ns   10,000 us   10 ms
-Read 1 MB sequentially from HDD     30,000,000   ns   30,000 us   30 ms 
+Send 1 KB over 1 Gbps network           10,000 ns       10 us   0.01 ms
+Read 4 KB randomly from SSD*           150,000 ns      150 us   0.15 ms
+HDD seek                            10,000,000 ns   10,000 us     10 ms
+Read 1 MB sequentially from memory     250,000 ns      250 us   0.25 ms
+Read 1 MB sequentially from SSD*     1,000,000 ns    1,000 us      1 ms 
+Read 1 MB sequentially from HDD     30,000,000 ns   30,000 us     30 ms 
+
 **Throughput**
 Volume of requests, transaction, or data processed per unit time. 
 **Tail Metrics**
