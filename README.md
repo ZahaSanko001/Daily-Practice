@@ -11,12 +11,12 @@ Daily practice toward becoming a stronger backend software engineer. Mostly C#, 
 
 | Current streak | Longest streak | Solutions | Active days |
 |:-:|:-:|:-:|:-:|
-| **1** days | **34** days | **48** | **39** |
+| **1** days | **34** days | **49** | **39** |
 
 | Category | Solved | |
 |---|--:|---|
-| Algorithms | 16 | `██████████` |
-| SQL | 16 | `██████████` |
+| Algorithms | 17 | `██████████` |
+| SQL | 16 | `█████████░` |
 | Concurrency & LLD | 7 | `████░░░░░░` |
 | Builds | 3 | `██░░░░░░░░` |
 | System design | 6 | `████░░░░░░` |
