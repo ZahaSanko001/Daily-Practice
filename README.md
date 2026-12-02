@@ -7,11 +7,11 @@ Daily practice toward becoming a stronger backend software engineer. Mostly C#, 
 <!-- STATS:START -->
 <p align="center"><img src="assets/progress.svg" alt="Activity over the last 26 weeks"></p>
 
-> **1-day streak is on the line. One solution keeps it alive.**
+> **2 in a row. Consistency is built exactly like this.**
 
 | Current streak | Longest streak | Solutions | Active days |
 |:-:|:-:|:-:|:-:|
-| **1** days | **34** days | **49** | **39** |
+| **2** days | **34** days | **49** | **40** |
 
 | Category | Solved | |
 |---|--:|---|
