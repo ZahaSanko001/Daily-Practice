@@ -7,15 +7,15 @@ Daily practice toward becoming a stronger backend software engineer. Mostly C#, 
 <!-- STATS:START -->
 <p align="center"><img src="assets/progress.svg" alt="Activity over the last 26 weeks"></p>
 
-> **The streak reset, the skills didn't. Solve one today and start a new run.**
+> **1 in a row. Consistency is built exactly like this.**
 
 | Current streak | Longest streak | Solutions | Active days |
 |:-:|:-:|:-:|:-:|
-| **0** days | **34** days | **55** | **46** |
+| **1** days | **34** days | **56** | **47** |
 
 | Category | Solved | |
 |---|--:|---|
-| Algorithms | 18 | `█████████░` |
+| Algorithms | 19 | `██████████` |
 | SQL | 20 | `██████████` |
 | Concurrency & LLD | 7 | `████░░░░░░` |
 | Builds | 3 | `██░░░░░░░░` |
